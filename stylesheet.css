@@ -215,4 +215,37 @@ a:hover {
 	
 	color:black;
 	text-decoration:underline;
+	
+}
+a:hover {
+	
+	color:black;
+	text-decoration:underline;
+	a[href*="5e.tools"] {
+    color: #8e44ad;
+    font-weight: bold;
+    text-shadow: 0 0 3px #b76aff;
+    animation: purplePulse 2s infinite ease-in-out;
+    transition: color 0.3s ease;
+}
+
+@keyframes purplePulse {
+    0% {
+        text-shadow: 0 0 2px #b76aff;
+    }
+    50% {
+        text-shadow: 0 0 10px #a020f0,
+                     0 0 18px #bf80ff;
+    }
+    100% {
+        text-shadow: 0 0 2px #b76aff;
+    }
+}
+
+a[href*="5e.tools"]:hover {
+    color: #b266ff;
+    text-decoration: underline;
+    text-shadow: 0 0 12px #a020f0,
+                 0 0 20px #bf80ff;
+}
 }
