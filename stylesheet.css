@@ -211,24 +211,17 @@ a:visited {
 	color: #2E302E;
 }
 
-a:hover {
-	
-	color:black;
-	text-decoration:underline;
-	
-}
-a:hover {
+a[href*="5e.tools"] {
     color: black;
-    text-decoration: underline;
+    transition: color 0.3s ease;
 }
 
-/* Purple pulsing effect for 5e Tools */
-a[href*="5e.tools"] {
-    color: #8e44ad;
+/* Purple pulsing effect */
+a[href*="5e.tools"]:hover {
+    color: #b266ff;
     font-weight: bold;
-    text-shadow: 0 0 3px #b76aff;
+    text-decoration: underline;
     animation: purplePulse 2s infinite ease-in-out;
-    transition: color 0.3s ease;
 }
 
 @keyframes purplePulse {
@@ -242,12 +235,4 @@ a[href*="5e.tools"] {
     100% {
         text-shadow: 0 0 2px #b76aff;
     }
-}
-
-
-a[href*="5e.tools"]:hover {
-    color: #b266ff;
-    text-decoration: underline;
-    text-shadow: 0 0 12px #a020f0,
-                 0 0 20px #bf80ff;
 }
