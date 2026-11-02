@@ -218,10 +218,12 @@ a:hover {
 	
 }
 a:hover {
-	
-	color:black;
-	text-decoration:underline;
-	a[href*="5e.tools"] {
+    color: black;
+    text-decoration: underline;
+}
+
+/* Purple pulsing effect for 5e Tools */
+a[href*="5e.tools"] {
     color: #8e44ad;
     font-weight: bold;
     text-shadow: 0 0 3px #b76aff;
@@ -242,10 +244,10 @@ a:hover {
     }
 }
 
+
 a[href*="5e.tools"]:hover {
     color: #b266ff;
     text-decoration: underline;
     text-shadow: 0 0 12px #a020f0,
                  0 0 20px #bf80ff;
-}
 }
